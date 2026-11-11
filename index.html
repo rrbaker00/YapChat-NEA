@@ -4,25 +4,31 @@
         <link rel="icon" type="image/png" sizes="32x32" href="Better web logo.png">
         <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
         <link rel="stylesheet" href="style.css">
-        <title>YAPchat</title> 
+        <script src="scripts.js"></script>
     </head>
     <body id="login_page">
         <!--This is a form for logging in-->
-        <div id="loginForm" class="wrapper">
-            <h1>Log In</h1>
-            <div class="input_box">
-                <input type="text" placeholder="Username" required>
-                <i class="bx bxs-user"></i>
-            </div>
-            <div class="input_box">
-                <input type="password" placeholder="Password" required>
-                <i class='bx bxs-lock-alt'></i>
-            </div>
-            <div>
-                <button class="btn" type="button" onclick="">Submit</button>
+        <div class="wrapper">
+            <form class="login_form" action="login.php" id="loginForm" method="post">
+                <h1>Login</h1>
+                <div class="input_box">
+                    <label for="username"></label><input type="text" id="username" name="username" placeholder="Username" required>
+                    <i class="bx bxs-user"></i>
+                </div>
+                <div class="input_box">
+                    <label for="password"></label><input type="password" id="password" name="password" placeholder="Password" required>
+                    <i class='bx bxs-lock-alt'></i>
+                </div>
+                <div class="toggle_password">
+                    <input type="checkbox" id="show_password" name="show_password" onclick="password_toggle()">
+                    <label for="show_password">Show Password</label>
+                </div>
+                <br>
+            <div class = "submit_div">
+                <button class="btn" id="login_submit" name="login_submit" type="submit">Submit</button>
             </div>
             <br>
-        <a href="signup_page.html"><button class="btn" id="signupBtn" onclick="signup_redirect()">Sign up</button></a>
-        <script src="scripts.js"></script>
+            </form>
+        <a href="signup_page.html"><button class="btn" id="signupBtn">Sign up</button></a>
     </body>
 </html>

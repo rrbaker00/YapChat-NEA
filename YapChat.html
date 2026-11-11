@@ -8,12 +8,50 @@
         <title>YAPchat</title>
     </head>
     <body id="main_page">
-        <div class="" id="sidemenu">
-            <div overlay_content>
-                <a href="#">Sighout</a>
-                
+        <header>
+            <nav class="nav-container">
+                <img src="Better web logo.png" alt="YAPchat Logo" class="logo">
+                <ul class="nav-links">
+                    <li><a href="main.html">Home</a></li>
+                    <li><a href="add_friend.php">Add a Friend</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="main-content">
+            <div class="wrapper">
+                <h1>Welcome to YAPchat!</h1>
+                <p>Connect with your friends and family, share moments, and stay in touch. YAPchat is here to make communication easy and fun.</p>
+                <a href="add_friend.php"><button class="btn primary-btn">Add a Friend</button></a>
+            </div>
+
+            <div class="features-section wrapper">
+                <h2>Our Features</h2>
+                <div class="features-container">
+                    <div class="feature-item">
+                        <i class='bx bx-chat'></i>
+                        <h3>Instant Messaging</h3>
+                        <p>Chat with your friends instantly, anytime and anywhere.</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class='bx bx-video'></i>
+                        <h3>Video Calls</h3>
+                        <p>Make high-quality video calls with your loved ones.</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class='bx bx-user-plus'></i>
+                        <h3>Connect Easily</h3>
+                        <p>Add friends and create groups to stay connected.</p>
+                    </div>
+                </div>
             </div>
         </div>
-        <button onclick="welcome_msg()">click me</button>
+
+        <footer>
+            <div class="footer-container">
+                <p>&copy; 2024 YAPchat. All rights reserved.</p>
+            </div>
+        </footer>
+        <script src="scripts.js"></script>
     </body>
 </html>

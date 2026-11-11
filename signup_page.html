@@ -1,7 +1,5 @@
-<!DOCTYPE html>
 <html lang="english">
     <head>
-        <script src="scripts.js"></script>
         <link rel="icon" type="image/png" sizes="32x32" href="Better web logo.png">
         <link rel="stylesheet" href="style.css">
         <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
@@ -10,18 +8,18 @@
     <body id="signup_page">
         <!--This is a form for sighing up-->
         <div class="wrapper">
-            <form class="sighup_form" action="signup.php" id="signupForm" method="post">
+            <form class="signup_form" id="signupForm">
                 <h1>Sign Up</h1> 
                 <div class="input_box">
-                    <input type="text" id="username" name="username" placeholder="Username (This must be unique)" required>
+                    <label for="username"></label><input type="text" id="username" name="username" placeholder="Username (This must be unique)" required>
                     <i class="bx bxs-user"></i>
                 </div>
                 <div class="input_box">
-                    <input type="password" id="password" name="password" placeholder="Password" required>
+                    <label for="password"></label><input type="password" id="password" name="password" placeholder="Password" required>
                     <i class='bx bxs-lock-alt'></i>
                 </div>
                 <div class="input_box">
-                    <input type="password"  id="check_password" name="check_password" placeholder="Check Password" required>
+                    <label for="check_password"></label><input type="password" id="check_password" name="check_password" placeholder="Check Password" required>
                     <i class='bx bxs-lock-alt'></i>
                 </div>
                 <div class="toggle_password">
@@ -29,23 +27,24 @@
                     <label for="show_password">Show Password</label>
                 </div>
                 <div class="input_box">
-                    <input type="text" id="firstname" name="firstname" placeholder="First Name" required>
+                    <label for="firstname"></label><input type="text" id="firstname" name="firstname" placeholder="First Name" required>
                     <i class='bx bx-male-female' ></i>
                 </div>
                 <div class="input_box">
-                    <input type="text" id="lastname" name="lastname" placeholder="Last Name" required>
+                    <label for="lastname"></label><input type="text" id="lastname" name="lastname" placeholder="Last Name" required>
                     <i class='bx bx-male-female' ></i>
                 </div>
                 <div class="input_box">
-                    <input type="email" id="email" name="email" placeholder="Email" required>
+                    <label for="email"></label><input type="email" id="email" name="email" placeholder="Email" required>
                     <i class='bx bxs-envelope'></i>
                 </div>
             <div class = "submit_div">  
-                <button class="btn" id="signup_submit" name="signup_submit" type="submit">Submit</button>
+                <button type="submit" class="btn" id="signup_submit" name="signup_submit">Submit</button>
             </div>
             <br>
             </form>
-            <a href=index.html><button class="btn" id="login_redirect">Login</button></a>
+            <a href="index.html"><button class="btn" id="signupBtn">Login</button></a>
         </div>
+        <script src="scripts.js"></script>
     </body>
 </html>
